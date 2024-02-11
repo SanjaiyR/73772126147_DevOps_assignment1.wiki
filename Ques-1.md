@@ -39,6 +39,9 @@ f) Pull Request
 g) Branching & Merging Commands
 
 ![git branching](https://github.com/SanjaiyR/73772126147_DevOps_assignment1/assets/121963287/c48aead6-84c5-4372-8ecd-e1f25ca975b0)
+
+![git merge](https://github.com/SanjaiyR/73772126147_DevOps_assignment1/assets/121963287/d396497d-9429-4446-98ce-febead7f69b2)
+
  
 h) Branch Protection Rules & Merge Conflicts
 
